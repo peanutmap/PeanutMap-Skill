@@ -1,0 +1,8 @@
+# 密钥与临时产物不进版本库
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.pyc
+.tmp/
